@@ -3,6 +3,18 @@
 **An AI placement-preparation platform: students practise with a speaking 3D interviewer, recruiters compare
 candidates with explainable scores, mentors track progress, and admins run the whole placement drive.**
 
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini%20%2B%20Ollama-8E75B2?logo=googlegemini&logoColor=white)
+![Three.js](https://img.shields.io/badge/3D%20interviewer-Three.js-black?logo=threedotjs)
+![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
+
+🔗 **[Live demo](https://hiresense-web-lv8l.onrender.com/)** (free hosting: the first load can take up to a minute while
+the server wakes up) &nbsp;·&nbsp; ⭐ If you find this project useful, please star the repo!
+
+![HireSense live voice interview](docs/screenshots/voice-interview.png)
+
 HireSense ("AI-Powered Intelligent Interview and Placement Assessment System") is a full-stack web app with four
 portals (**Student, Recruiter, Mentor, Admin**) on one FastAPI backend and MongoDB database. The language model is
 Google Gemini by default, with a local Ollama model as automatic fallback, or as the only provider if you want
